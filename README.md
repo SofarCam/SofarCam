@@ -1,16 +1,37 @@
-# React + Vite
+# Cameron Currence
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**AI automation & implementation** · Photographer · Founder · Charlotte, NC
 
-Currently, two official plugins are available:
+I turn manual, repetitive work into AI-assisted workflows that people actually use. I run multi-agent systems with Claude Code and OpenClaw, and I build them with human approval gates and safety limits so they're safe to leave running.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## What I work on
 
-## React Compiler
+- **AI automation and agent workflows** for small businesses and agencies, built with the Claude API, Claude Code, and OpenClaw
+- **Agent governance:** a Python layer with budget caps, model routing, an overnight halt window, a kill switch, and tests
+- **[SofarSeven](https://shotbyseven777.com):** my photography studio, with a website built through an orchestrated OpenClaw + Claude Code pipeline
+- **The Content Engine:** one photo shoot turned into about 30 days of social content
+- **Investorpreneur:** a Bitcoin and entrepreneurship education newsletter
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## This repo
 
-## Expanding the ESLint configuration
+The source for my personal hub site.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React 19, Vite, Tailwind CSS, Framer Motion, React Router
+- Serverless API routes (`/api`) for content fetching, content generation, LLM calls, and newsletter signup
+- Deployed on Vercel
+
+```bash
+npm install
+npm run dev
+```
+
+## Background
+
+Sales management and operations, then AI automation. B.A. in Entrepreneurship, North Carolina A&T.
+
+## Open to
+
+AI automation, solutions engineering, and implementation roles, plus select client projects.
+
+- LinkedIn: [cameroncurrence](https://www.linkedin.com/in/cameroncurrence)
+- Instagram: [@sofar.cam](https://instagram.com/sofar.cam)
